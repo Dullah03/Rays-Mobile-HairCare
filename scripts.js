@@ -29,7 +29,7 @@ DEVELOPER INSTRUCTIONS FOR UPDATING SITE CONTENT:
 
 // Configuration
 const CONFIG = {
-    version: '1',
+    version: '16',
     phone: '206-650-1544',
     email: 'rayemerald@hotmail.com',
     services: [
