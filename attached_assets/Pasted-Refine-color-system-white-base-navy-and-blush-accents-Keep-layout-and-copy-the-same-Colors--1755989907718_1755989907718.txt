@@ -1,0 +1,65 @@
+Refine color system: white base, navy and blush accents. Keep layout and copy the same.
+
+Colors
+- brandBlue: #2B4A83
+- brandPink: #E7B0B7
+- white: #FFFFFF
+
+1) In the <head> of ALL pages, replace the old global style block with:
+<style>
+  :root{ --brand-blue:#2B4A83; --brand-pink:#E7B0B7; }
+  html,body{ background:#FFFFFF; color:#2B4A83; }
+</style>
+
+2) Tailwind palette stays the same, but adjust usage:
+- Replace large section backgrounds:
+  bg-brandBlue  → bg-white or bg-brandBlue/5
+  bg-brandPink  → bg-brandPink/10
+- Keep footer only as a solid band:
+  footer: bg-brandBlue text-white
+- Header:
+  header: bg-white text-brandBlue border-b border-brandBlue/10
+
+3) Cards and feature boxes:
+- Use white cards with subtle borders:
+  class="bg-white text-brandBlue rounded-2xl border border-brandBlue/10 shadow-lg"
+- On hover:
+  class="hover:border-brandBlue/20 hover:shadow-xl"
+
+4) Buttons:
+- Primary:
+  class="bg-brandPink text-brandBlue hover:bg-brandPink/90 focus:ring-2 focus:ring-brandBlue/30"
+- Secondary:
+  class="bg-white text-brandBlue border border-brandBlue/30 hover:bg-brandBlue/5"
+
+5) Text and links:
+- Headings: text-brandBlue
+- Subheads: text-brandBlue/80
+- Body: text-brandBlue/90
+- Links: text-brandBlue underline underline-offset-4 hover:text-brandBlue/70
+
+6) Hero section tweaks:
+- Wrapper: bg-white
+- Image frame:
+  class="rounded-2xl ring-1 ring-brandBlue/10 shadow-2xl"
+- Remove any solid pink or navy fills behind the hero image
+
+7) Section rhythm:
+- Alternate backgrounds for breathing room:
+  Section A: bg-white
+  Section B: bg-brandPink/10
+  Repeat down the page
+
+8) Clean up project wide:
+- Search and replace:
+  - "bg-brandBlue " → "bg-white "
+  - "bg-brandPink " → "bg-brandPink/10 "
+  - Keep footer as bg-brandBlue
+- Remove any inline styles that set dark backgrounds on large containers
+
+9) Acceptance checks:
+- Body background is white on every page
+- Header is white with navy text and a thin divider
+- Cards are white with navy text and soft borders
+- Only the footer is solid navy
+- No full width solid pink sections, use blush at 10 percent for tint only

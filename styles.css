@@ -91,11 +91,11 @@ h1,h2,h3,.logo-text{ font-family: var(--font-heading); font-weight: 600; letter-
 
 /* Button Styles */
 .btn-primary {
-    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 ring-1 ring-brandBlue/20 hover:ring-brandBlue/40 focus:outline-none focus:ring-2 focus:ring-brandBlue/40;
+    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
 }
 
 .btn-secondary {
-    @apply border border-brandPink text-brandPink hover:bg-brandPink hover:text-brandBlue px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:ring-brandPink/40 focus:outline-none focus:ring-2 focus:ring-brandPink/40;
+    @apply bg-white text-brandBlue border border-brandBlue/30 hover:bg-brandBlue/5 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
 }
 
 /* Image Card Styles with 4:3 ratio */
