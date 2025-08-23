@@ -30,13 +30,26 @@ html{ font-family: var(--font-body); -webkit-font-smoothing: antialiased; -moz-o
 h1,h2,h3{ font-family: var(--font-heading); font-weight: 600; letter-spacing: .1px; }
 
 .logo-text{
-  font-family: "Alex Brush", cursive;
-  font-weight: 400;
-  letter-spacing: .2px;
-  color: #2B4A83;
-  font-size: clamp(1.25rem, 1.2rem + 1.2vw, 1.85rem);
-  line-height: 1.1;
-  white-space: nowrap;
+  font-family: "Alex Brush", cursive;   /* your current font */
+  font-weight: 600;                     /* allow browser faux bold where supported */
+  font-synthesis-weight: auto;
+  color: #2B4A83;                       /* navy */
+  letter-spacing: .15px;
+  font-size: clamp(1.35rem, 1rem + 1.6vw, 2.1rem);
+  line-height: 1.05;
+
+  /* subtle thickness without changing the look */
+  text-shadow:
+    0 0 .01px currentColor,
+    .22px 0 currentColor,
+   -.22px 0 currentColor,
+    0 .22px currentColor,
+    0 -.22px currentColor;
+}
+
+/* Safari improvement, optional */
+@supports (-webkit-text-stroke: .2px currentColor) {
+  .logo-text { -webkit-text-stroke: .15px currentColor; }
 }
 .btn, button, .cta{ font-family: var(--font-body); font-weight: 600; }
 .lead{ font-size: 1.05rem; line-height: 1.7; }
