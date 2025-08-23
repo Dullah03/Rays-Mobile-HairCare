@@ -52,19 +52,21 @@ h1,h2,h3{ font-family: var(--font-heading); font-weight: 600; letter-spacing: .1
   .logo-text { -webkit-text-stroke: .15px currentColor; }
 }
 
-/* Navigation links with Alex Brush normal weight */
-.nav-script a, 
-nav a:not(.logo-text):not(.btn):not(.cta),
-header nav a:not(.logo-text):not(.btn):not(.cta) {
-  font-family: "Alex Brush", cursive !important;
-  font-weight: 400 !important;        /* original thin weight */
-  font-synthesis-weight: none;        /* prevent faux bold */
-  text-shadow: none !important;       /* remove earlier thickening */
-  -webkit-text-stroke: 0 !important;  /* remove stroke if any */
-  letter-spacing: .1px;
+/* Navigation links with clean sans serif */
+header nav a:not(.logo-text){
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+  font-weight: 600;
+  letter-spacing: .2px;
   color: #2B4A83;
   font-size: clamp(.95rem, .9rem + .25vw, 1.05rem);
-  line-height: 1.15;
+  line-height: 1.2;
+  text-shadow: none;
+  text-decoration: none;
+}
+header nav a:not(.logo-text):hover,
+header nav a:not(.logo-text):focus{
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .btn, button, .cta{ font-family: var(--font-body); font-weight: 600; }
