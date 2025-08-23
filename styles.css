@@ -91,11 +91,11 @@ h1,h2,h3,.logo-text{ font-family: var(--font-heading); font-weight: 600; letter-
 
 /* Button Styles */
 .btn-primary {
-    @apply bg-blue-600 text-white hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2;
+    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 ring-1 ring-brandBlue/20 hover:ring-brandBlue/40 focus:outline-none focus:ring-2 focus:ring-brandBlue/40;
 }
 
 .btn-secondary {
-    @apply border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2;
+    @apply border border-brandPink text-brandPink hover:bg-brandPink hover:text-brandBlue px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:ring-brandPink/40 focus:outline-none focus:ring-2 focus:ring-brandPink/40;
 }
 
 /* Image Card Styles with 4:3 ratio */
@@ -109,7 +109,7 @@ h1,h2,h3,.logo-text{ font-family: var(--font-heading); font-weight: 600; letter-
 
 /* Focus Styles for Accessibility */
 .focus-visible:focus {
-    @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+    @apply outline-none ring-2 ring-brandPink ring-offset-2;
 }
 
 /* Mobile Menu Styles */
@@ -143,16 +143,16 @@ h1,h2,h3,.logo-text{ font-family: var(--font-heading); font-weight: 600; letter-
 }
 
 ::-webkit-scrollbar-track {
-    background: #f1f5f9;
+    background: var(--brand-blue);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
+    background: var(--brand-pink);
     border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #94a3b8;
+    background: color-mix(in srgb, var(--brand-pink) 80%, transparent);
 }
 
 /* Print Styles */

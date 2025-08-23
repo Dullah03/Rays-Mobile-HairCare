@@ -1,0 +1,70 @@
+Change the entire site color palette to match the logo exactly. Use only these two colors, no white, no gray:
+- brandBlue: #2B4A83
+- brandPink: #E7B0B7
+
+1) Define the palette once on every page head, right after the Tailwind CDN:
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brandBlue: '#2B4A83',
+          brandPink: '#E7B0B7'
+        }
+      }
+    }
+  }
+</script>
+<style>
+  :root{ --brand-blue:#2B4A83; --brand-pink:#E7B0B7; }
+  html,body{ background:#2B4A83; color:#E7B0B7; }
+</style>
+
+2) Global swap, project wide:
+- Replace bg-white, bg-slate-50, bg-gray-50 with: bg-brandBlue
+- Replace text-slate-900, text-gray-900, text-black with: text-brandPink
+- Replace text-slate-700, text-slate-600 with: text-brandPink/90
+- Replace border-slate-200, border-gray-200 with: border-brandPink/30
+- Replace shadow-* if used with: ring-1 ring-brandPink/20
+
+3) Header and footer:
+- Header container: bg-brandBlue, text-brandPink
+- Logo text: text-brandPink
+- Nav links: text-brandPink/90 hover:text-brandPink
+- Footer: bg-brandBlue, text-brandPink
+
+4) Sections:
+- Alternate backgrounds to avoid monotony:
+  Section A: bg-brandBlue text-brandPink
+  Section B: bg-brandPink text-brandBlue
+- For any card components:
+  bg-brandPink, text-brandBlue, ring-1 ring-brandBlue/20, hover:ring-brandBlue/40
+
+5) Buttons:
+- Primary: bg-brandPink text-brandBlue hover:bg-brandPink/90 focus:ring-2 focus:ring-brandBlue/40
+- Secondary: bg-brandBlue text-brandPink hover:text-brandPink/80 underline-offset-4
+- Remove any btn classes that introduce gray or white
+
+6) Images and separators:
+- Give images separation without white:
+  class="rounded-xl ring-1 ring-brandPink/20"
+- Horizontal rules: border-brandPink/30
+
+7) Icons:
+- Ensure icons inherit currentColor so they switch with text:
+  apply fill-current or stroke-current and text-brandPink or text-brandBlue as needed
+
+8) Clean up any leftovers:
+- Search for bg-*, text-*, border-* that are not brandBlue or brandPink, replace accordingly
+- Remove any inline styles that set white backgrounds
+
+9) Return proof:
+- Show the <head> of index.html with the tailwind.config and <style> block
+- Paste one example section before and after the change
+- Confirm that there is no white on any page: backgrounds, cards, buttons, borders, text
+
+Acceptance:
+- Every page uses only #2B4A83 and #E7B0B7, including tints via /opacity
+- Body background is brandBlue, text is brandPink by default
+- Cards use brandPink with brandBlue text
+- All links and buttons are legible with sufficient contrast
