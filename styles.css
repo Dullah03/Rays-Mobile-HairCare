@@ -27,7 +27,17 @@ These changes should cover most content updates needed for the business.
   --font-body: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 html{ font-family: var(--font-body); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-h1,h2,h3,.logo-text{ font-family: var(--font-heading); font-weight: 600; letter-spacing: .1px; }
+h1,h2,h3{ font-family: var(--font-heading); font-weight: 600; letter-spacing: .1px; }
+
+.logo-text{
+  font-family: "Alex Brush", cursive;
+  font-weight: 400;
+  letter-spacing: .2px;
+  color: #2B4A83;
+  font-size: clamp(1.25rem, 1.2rem + 1.2vw, 1.85rem);
+  line-height: 1.1;
+  white-space: nowrap;
+}
 .btn, button, .cta{ font-family: var(--font-body); font-weight: 600; }
 .lead{ font-size: 1.05rem; line-height: 1.7; }
 
