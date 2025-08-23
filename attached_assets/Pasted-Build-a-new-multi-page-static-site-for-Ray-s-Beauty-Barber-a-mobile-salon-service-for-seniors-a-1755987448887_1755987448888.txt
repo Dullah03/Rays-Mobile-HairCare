@@ -1,0 +1,100 @@
+Build a new multi-page static site for “Ray’s Beauty & Barber”, a mobile salon service for seniors and homebound clients. Use HTML, Tailwind via CDN, and light vanilla JS with gentle scroll animations.
+
+Brand and content, taken from the intake form:
+- Business: Ray’s Beauty & Barber
+- Owner: Ray Llarenas, Certified Nurse Assistant, licensed cosmetology
+- Focus: seniors, disabled clients, general clients, in-home service
+- Areas served: Arlington, North Seattle, Shoreline, West Seattle, Eastside, South Seattle, Federal Way, Tacoma
+- Services: Haircut, Beard Trim, Coloring, Styling, Perm, plus “other”
+- Pricing: offer per visit and packages, no travel fees, no discounts for now
+- Availability: by appointment, book 3 to 5 days in advance, days Monday to Sunday
+- CTA: Call or Text to Book, phone 206-650-1544, email rayemerald@hotmail.com
+- Style: clean and modern, warm and inviting, blue primary
+- Disclaimers: in-home only, do not include medical details in forms
+(Use this information verbatim where appropriate.)
+
+
+typescript
+Copy
+Edit
+Pages
+1) Home: clear hero with “Mobile salon care for seniors at home”, two primary CTAs: Call and Text, secondary CTA: Request a visit form. Show three-step “How it works” (Book, We come to you, Enjoy care), service highlights, service areas, CNA credential and licensed cosmetologist trust block, testimonials placeholder, FAQ preview, contact strip.
+
+2) Services: cards for Haircut, Beard Trim, Coloring, Styling, Perm, Other. Each card: short description tailored to seniors and home care, typical time, starting price placeholder.
+
+3) Pricing: simple table for per-visit and packages, note “No travel fees”, “By appointment, book 3 to 5 days in advance”.
+
+4) Areas We Serve: list the eight areas, small inline map with pins or a simple list with check icons, note “In-home only”.
+
+5) About Ray: friendly photo placeholder, Ray’s CNA background, why seniors and homebound clients, safety and kindness focus.
+
+6) FAQ: 8 to 10 items, include booking lead time, payment methods, infection control, equipment brought, appointment length.
+
+7) Gallery: placeholder grid, ready for client photos later.
+
+8) Contact: big call button, text button, email link, short non-PHI request form with mailto fallback, hours “By appointment”.
+
+Global
+- Header: logo lockup “Ray’s Beauty & Barber”, sticky, mobile drawer.
+- Footer: NAP, quick links, social placeholders.
+- Fonts: Inter for text, Plus Jakarta Sans for headings.
+- Palette: blue primary, warm neutral backgrounds, accessible contrast.
+- Icons: Lucide via simple inline SVGs, no extra library.
+
+Animations and polish
+- IntersectionObserver scroll reveal: 24 px lift and fade in 320 ms, stagger 120 ms, respect prefers-reduced-motion.
+- Button hover: subtle translate-y and shadow.
+- Image cards: 4:3 ratio, object-cover, soft radius, shadow on hover.
+
+Accessibility and SEO
+- Skip link, semantic headings, focus styles.
+- JSON-LD LocalBusiness or HealthAndBeautyBusiness with name, phone, email, areaServed list, inLanguage en-US.
+- Title and meta description per page, include “mobile salon for seniors” and the city list on relevant pages.
+
+Content details to include
+- Phone everywhere as tel:2066501544, email as mailto:rayemerald@hotmail.com
+- Booking note: “By appointment, please book 3 to 5 days in advance”
+- Trust copy: “Certified Nurse Assistant, licensed cosmetologist, experienced with seniors and clients with disabilities”
+- Service areas list exactly as provided
+- Disclaimers: “Services performed at client homes, please do not include medical details in messages”
+
+Code quality
+- Keep Tailwind CDN for this build, no toolchain.
+- Add BFCache guard at the top of <body> on every page:
+  <script>window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});</script>
+- In scripts.js, ensure fresh navigation so old pages never appear:
+  document.addEventListener('DOMContentLoaded',function(){
+    const V='1';
+    function bump(h){const u=new URL(h,location.origin);
+      if(u.origin!==location.origin)return h;
+      if(u.pathname==='/' )u.pathname='/index.html';
+      if(!u.pathname.endsWith('.html'))return h;
+      u.searchParams.set('v',V);u.searchParams.set('t',Date.now());
+      return u.pathname+'?'+u.searchParams.toString();}
+    document.querySelectorAll('a[href]').forEach(a=>{
+      a.addEventListener('click',()=>{a.href=bump(a.href);});
+    });
+  });
+
+Design system
+- Spacing scale based on Tailwind defaults, container max-w-7xl, mx-auto, px-4 sm:px-6 lg:px-8.
+- Headings clamp: text-3xl md:text-5xl for H1, text-xl md:text-2xl for H2.
+- Cards: rounded-2xl, shadow-lg, border, bg-white.
+- Primary button: bg-blue-600 text-white, hover:bg-blue-700, focus:ring-2 ring-blue-400.
+
+Lead capture
+- Sticky “Check availability” badge on Home, opens a small non-PHI form: Name, Phone, Preferred time, Area. Mailto fallback to the email above. Show a simple success state.
+
+Deliverables
+- All 8 pages complete and linked
+- Animations added and reduced-motion respected
+- JSON-LD added to Home
+- Lighthouse pass for accessibility and best practices
+- Clear instructions at the top of scripts.js: how to change service list, areas, and prices
+
+Acceptance checks
+- Home hero shows phone and text buttons prominently
+- Services and Pricing list the offerings and per-visit and package notes
+- Areas page lists all eight cities, mobile friendly
+- Contact form warns “Do not include medical details”
+- Navigation between pages always fetches the newest HTML
