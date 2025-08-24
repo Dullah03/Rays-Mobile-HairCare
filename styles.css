@@ -52,8 +52,13 @@ h1,h2,h3{ font-family: var(--font-heading); font-weight: 600; letter-spacing: .1
   .logo-text { -webkit-text-stroke: .15px currentColor; }
 }
 
-/* Navigation links with clean sans serif */
-header nav a:not(.logo-text){
+/* Navigation links with cursive font */
+.nav-link {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+header nav a:not(.logo-text):not(.nav-link){
   font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
   font-weight: 600;
   letter-spacing: .2px;
