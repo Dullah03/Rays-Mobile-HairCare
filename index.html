@@ -7,13 +7,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
     <meta name="description" content="Professional mobile salon services for seniors and homebound clients in Seattle area. Certified Nurse Assistant & licensed cosmetologist Ray Llarenas brings beauty care to your home.">
     
-    <!-- Fonts - Load asynchronously for faster initial response -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;500;600;700&family=DM+Sans:wght@400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;500;600;700&family=DM+Sans:wght@400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Tailwind CSS - Load asynchronously -->
-    <script src="https://cdn.tailwindcss.com" async></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -28,20 +28,11 @@
     </script>
     <style>
         :root{ --brand-blue:#2B4A83; --brand-pink:#D99AA4; }
-        html,body{ background:#FFFFFF; color:#2B4A83; font-family: system-ui, -apple-system, sans-serif; }
-        /* Critical styles for immediate render */
-        .container{ max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
-        .header{ background: white; padding: 1rem 0; box-shadow: 0 1px 3px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 40; }
-        .logo{ font-family: 'Alex Brush', cursive; font-size: 2rem; color: #2B4A83; text-decoration: none; }
-        .nav-link{ color: #2B4A83; text-decoration: none; padding: 0.5rem 1rem; }
-        .hero{ background: #D99AA4; background-opacity: 0.2; padding: 4rem 0; text-align: center; }
-        /* Hide content until styles load to prevent FOUC */
-        .loading-hide { opacity: 0; }
-        .loaded .loading-hide { opacity: 1; transition: opacity 0.3s; }
+        html,body{ background:#FFFFFF; color:#2B4A83; }
     </style>
     
-    <!-- Custom Styles - Load asynchronously -->
-    <link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
     
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -743,6 +734,7 @@
                     <h4 class="font-heading font-semibold mb-4">Quick Links</h4>
                     <ul class="space-y-2">
                         <li><a href="services.html" class="text-white/90 hover:text-white">Services</a></li>
+                        <li><a href="pricing.html" class="text-white/90 hover:text-white">Pricing</a></li>
                         <li><a href="areas.html" class="text-white/90 hover:text-white">Areas We Serve</a></li>
                         <li><a href="about.html" class="text-white/90 hover:text-white">About Ray</a></li>
                         <li><a href="faq.html" class="text-white/90 hover:text-white">FAQ</a></li>
@@ -758,13 +750,6 @@
         </div>
     </footer>
 
-    <!-- Custom JavaScript - Load asynchronously -->
-    <script src="scripts.js" defer></script>
-    <script>
-        // Mark page as loaded to show content
-        document.addEventListener('DOMContentLoaded', function() {
-            document.body.classList.add('loaded');
-        });
-    </script>
+    <script src="scripts.js"></script>
 </body>
 </html>
