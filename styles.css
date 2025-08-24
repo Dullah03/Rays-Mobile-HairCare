@@ -485,6 +485,9 @@ html {
 .text-xl { font-size: 2rem !important; line-height: 2.75rem !important; }
 .text-sm { font-size: 1.375rem !important; line-height: 2rem !important; }
 
+/* Global Paragraph Text Sizing */
+p { font-size: 1.375rem !important; line-height: 2rem !important; }
+
 /* Responsive Typography Adjustments */
 @media (max-width: 640px) {
     .text-responsive-xl {
