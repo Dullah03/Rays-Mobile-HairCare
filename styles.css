@@ -206,11 +206,11 @@ header nav a:not(.logo-text):focus{
 
 /* Button Styles */
 .btn-primary {
-    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
+    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-8 py-4 rounded-full font-semibold transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
 }
 
 .btn-secondary {
-    @apply bg-white text-brandBlue border border-brandBlue/30 hover:bg-brandBlue/5 px-6 py-3 rounded-lg font-semibold transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
+    @apply bg-brandPink text-brandBlue hover:bg-brandPink/90 px-8 py-4 rounded-full font-semibold transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-brandBlue/30;
 }
 
 /* Image Card Styles with 4:3 ratio */
