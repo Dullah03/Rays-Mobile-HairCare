@@ -482,6 +482,28 @@ document.addEventListener('DOMContentLoaded', function() {
             document.body.removeChild(announcement);
         }, 1000);
     }
+
+    // Hero SVG Animation
+    const art = document.querySelector('.hero-svg');
+    if(art) {
+        const host = art.closest('.rounded-2xl');
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function reveal(){
+            host.classList.add('hero-animate');
+        }
+
+        if(prefersReduced){
+            reveal();
+        } else {
+            const io = new IntersectionObserver(entries=>{
+                entries.forEach(e=>{
+                    if(e.isIntersecting){ reveal(); io.disconnect(); }
+                });
+            }, { threshold: 0.3 });
+            io.observe(host);
+        }
+    }
 });
 
 // Service Worker Registration (for future PWA features)
