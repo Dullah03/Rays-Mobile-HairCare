@@ -480,10 +480,10 @@ html {
 }
 
 /* Enhanced Body Text Sizing */
-.text-base { font-size: 1.25rem !important; line-height: 1.875rem !important; }
-.text-lg { font-size: 1.375rem !important; line-height: 2rem !important; }
-.text-xl { font-size: 1.5rem !important; line-height: 2.125rem !important; }
-.text-sm { font-size: 1.125rem !important; line-height: 1.75rem !important; }
+.text-base { font-size: 1.625rem !important; line-height: 2.25rem !important; }
+.text-lg { font-size: 1.75rem !important; line-height: 2.5rem !important; }
+.text-xl { font-size: 2rem !important; line-height: 2.75rem !important; }
+.text-sm { font-size: 1.375rem !important; line-height: 2rem !important; }
 
 /* Responsive Typography Adjustments */
 @media (max-width: 640px) {
