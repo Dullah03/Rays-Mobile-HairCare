@@ -496,6 +496,48 @@ p { font-size: 1.125rem !important; line-height: 1.75rem !important; }
 
 /* Responsive Typography Adjustments */
 @media (max-width: 640px) {
+    /* Make main headline much smaller on mobile */
+    .text-4xl {
+        font-size: 1.875rem !important; /* 30px instead of 36px */
+        line-height: 2.25rem !important;
+    }
+    
+    /* Reduce subtitle sizes on mobile */
+    .text-xl {
+        font-size: 1.125rem !important; /* 18px instead of 20px */
+        line-height: 1.75rem !important;
+    }
+    
+    /* Reduce medium text sizes */
+    .text-2xl {
+        font-size: 1.5rem !important; /* 24px instead of 24px */
+        line-height: 2rem !important;
+    }
+    
+    /* Make body text smaller on mobile */
+    p {
+        font-size: 1rem !important; /* 16px instead of 18px */
+        line-height: 1.5rem !important;
+    }
+    
+    /* Reduce button text size */
+    .text-lg {
+        font-size: 1rem !important; /* 16px instead of 18px */
+        line-height: 1.5rem !important;
+    }
+    
+    /* Reduce base text size */
+    .text-base {
+        font-size: 0.9rem !important; /* 14.4px instead of 16px */
+        line-height: 1.4rem !important;
+    }
+    
+    /* Make small text even smaller */
+    .text-sm {
+        font-size: 0.875rem !important; /* 14px */
+        line-height: 1.25rem !important;
+    }
+    
     .text-responsive-xl {
         font-size: 1.5rem;
         line-height: 2rem;
