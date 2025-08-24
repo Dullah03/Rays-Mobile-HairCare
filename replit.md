@@ -23,7 +23,7 @@ Preferred communication style: Simple, everyday language.
 
 ### Page Architecture
 - **Navigation**: Sticky header with mobile drawer navigation for easy access across devices
-- **Content Strategy**: Eight dedicated pages covering all aspects of the business (Home, Services, Pricing, Areas, About, FAQ, Gallery, Contact)
+- **Content Strategy**: Seven dedicated pages covering all aspects of the business (Home, Services, Areas, About, FAQ, Gallery, Contact) with pricing consolidated into the services page
 - **Call-to-Action Flow**: Primary CTAs (Call/Text) prominently featured, secondary CTA (contact form) as backup option
 
 ### JavaScript Implementation

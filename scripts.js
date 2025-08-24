@@ -4,7 +4,7 @@ DEVELOPER INSTRUCTIONS FOR UPDATING SITE CONTENT:
 1. Service List Updates:
    - Modify the services array below to add/remove/edit services
    - Update corresponding HTML in services.html
-   - Adjust pricing in pricing.html
+   - Adjust pricing in services.html
 
 2. Service Areas Updates:
    - Update the serviceAreas array below
@@ -12,7 +12,7 @@ DEVELOPER INSTRUCTIONS FOR UPDATING SITE CONTENT:
    - Update contact form dropdowns
 
 3. Pricing Updates:
-   - Update pricing displays in pricing.html
+   - Update pricing displays in services.html
    - Modify service cards in services.html
    - Adjust package descriptions
 
