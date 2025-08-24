@@ -71,6 +71,24 @@ document.addEventListener('DOMContentLoaded', function() {
             a.href = bump(a.href);
         });
     });
+    
+    // FAQ Toggle Functionality
+    document.querySelectorAll('.faq-toggle').forEach(toggle => {
+        toggle.addEventListener('click', function() {
+            const content = this.nextElementSibling;
+            const icon = this.querySelector('.faq-icon');
+            
+            if (content.classList.contains('hidden')) {
+                // Expand
+                content.classList.remove('hidden');
+                icon.textContent = '−';
+            } else {
+                // Collapse
+                content.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        });
+    });
 });
 
 // Mobile Menu Toggle
