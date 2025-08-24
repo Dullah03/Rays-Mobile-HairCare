@@ -418,9 +418,17 @@ function closeContactModal() {
 // Schedule Appointment Button Handler
 document.addEventListener('DOMContentLoaded', function() {
     const scheduleBtn = document.getElementById('availability-badge');
+    const mobileScheduleBtn = document.querySelector('.mobile-schedule-btn');
     
     if (scheduleBtn) {
         scheduleBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            openContactModal();
+        });
+    }
+    
+    if (mobileScheduleBtn) {
+        mobileScheduleBtn.addEventListener('click', function(e) {
             e.preventDefault();
             openContactModal();
         });

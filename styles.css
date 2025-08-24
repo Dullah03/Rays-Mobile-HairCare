@@ -500,18 +500,9 @@ p { font-size: 1.125rem !important; line-height: 1.75rem !important; }
         line-height: 2.25rem;
     }
     
-    /* Additional mobile optimization for Schedule button */
+    /* Hide floating Schedule button on mobile */
     #availability-badge {
-        position: fixed !important;
-        top: 70px !important;
-        right: 8px !important;
-        left: auto !important;
-        font-size: 0.875rem !important;
-        padding: 10px 14px !important;
-        min-height: 44px !important;
-        max-width: calc(100vw - 16px) !important;
-        z-index: 50 !important;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+        display: none !important;
     }
 }
 
