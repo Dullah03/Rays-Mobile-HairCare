@@ -198,41 +198,129 @@
     <!-- Main Content -->
     <main id="main">
         <!-- Hero Section -->
-        <section class="bg-white py-12 md:py-20">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
-                    <div class="lg:col-span-6">
-                        <h1 class="font-heading font-bold text-3xl md:text-5xl text-brandBlue leading-tight mb-6 animate-fade-in">
-                            Mobile salon care for seniors at home
-                        </h1>
-                        <p class="text-lg md:text-xl text-brandBlue/90 mb-8 animate-fade-in-delay-1">
-                            Professional beauty and barber services brought directly to your home. 
-                            Certified Nurse Assistant and licensed cosmetologist specializing in 
-                            care for seniors and homebound clients.
-                        </p>
+        <section class="relative overflow-hidden">
+            <!-- Background Elements -->
+            <div class="absolute inset-0 bg-gradient-to-br from-brandPink/30 via-white to-brandBlue/20 animated-gradient"></div>
+            <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23D99AA4" fill-opacity="0.1"%3E%3Ccircle cx="30" cy="30" r="1"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-50"></div>
+            
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+                <div class="lg:grid lg:grid-cols-12 lg:gap-12 items-center min-h-[70vh]">
+                    <div class="lg:col-span-7 space-y-8">
+                        <!-- Trust Badge -->
+                        <div class="inline-flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg border border-brandBlue/10 animate-fade-in">
+                            <div class="w-3 h-3 bg-brandPink rounded-full mr-3 animate-pulse"></div>
+                            <span class="text-sm font-semibold text-brandBlue">Licensed & Certified • Seattle's #1 Mobile Salon</span>
+                        </div>
+                        
+                        <!-- Main Headline -->
+                        <div class="space-y-4">
+                            <h1 class="font-heading font-bold text-4xl md:text-6xl xl:text-7xl text-brandBlue leading-[0.9] animate-fade-in-delay-1">
+                                Professional Beauty 
+                                <span class="text-brandPink relative">
+                                    Care
+                                    <svg class="absolute -bottom-2 left-0 w-full h-3 text-brandPink/30" viewBox="0 0 100 12" fill="currentColor">
+                                        <path d="M0 8c30-6 70-6 100 0l-100 4z"/>
+                                    </svg>
+                                </span>
+                                <br />
+                                <span class="bg-gradient-to-r from-brandBlue to-brandBlue/80 bg-clip-text text-transparent">
+                                    In Your Home
+                                </span>
+                            </h1>
+                            
+                            <p class="text-xl md:text-2xl text-brandBlue/80 leading-relaxed max-w-2xl animate-fade-in-delay-2">
+                                No more difficult trips to the salon. Ray brings professional beauty and barber services directly to your door – perfect for seniors who deserve comfort and convenience.
+                            </p>
+                        </div>
+                        
+                        <!-- Key Benefits -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6 animate-fade-in-delay-3">
+                            <div class="flex items-center space-x-3 bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-brandBlue/10">
+                                <div class="w-10 h-10 bg-brandPink/20 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brandBlue text-sm">Licensed CNA</p>
+                                    <p class="text-xs text-brandBlue/70">Healthcare trained</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3 bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-brandBlue/10">
+                                <div class="w-10 h-10 bg-brandPink/20 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2V7z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brandBlue text-sm">No Travel Fees</p>
+                                    <p class="text-xs text-brandBlue/70">Service at your door</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3 bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-brandBlue/10">
+                                <div class="w-10 h-10 bg-brandPink/20 rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brandBlue text-sm">Flexible Hours</p>
+                                    <p class="text-xs text-brandBlue/70">Your schedule</p>
+                                </div>
+                            </div>
+                        </div>
                         
                         <!-- Primary CTAs -->
-                        <div class="flex flex-col sm:flex-row gap-4 mb-6 animate-slide-up">
-                            <a href="tel:2066501544" class="bg-brandPink text-brandBlue hover:bg-brandPink/90 px-8 py-4 rounded-full font-semibold text-center transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30 button-hover shimmer">
-                                <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-                                </svg>
-                                Call Now
-                            </a>
-                            <a href="sms:2066501544" class="bg-brandPink text-brandBlue hover:bg-brandPink/90 px-8 py-4 rounded-full font-semibold text-center transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brandBlue/30 button-hover shimmer">
-                                <svg class="w-5 h-5 mr-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
-                                </svg>
-                                Text Us
-                            </a>
+                        <div class="space-y-4 animate-slide-up">
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <a href="tel:2066501544" class="group bg-brandPink text-brandBlue hover:bg-brandPink/90 px-10 py-5 rounded-full font-bold text-lg text-center transition-all duration-300 hover:scale-105 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-brandBlue/30 button-hover shimmer relative overflow-hidden">
+                                    <div class="flex items-center justify-center">
+                                        <svg class="w-6 h-6 mr-3 group-hover:rotate-12 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                        </svg>
+                                        Call Now • 206-650-1544
+                                    </div>
+                                </a>
+                                
+                                <a href="sms:2066501544" class="group bg-white/90 backdrop-blur-sm text-brandBlue hover:bg-white border-2 border-brandBlue/30 hover:border-brandBlue px-10 py-5 rounded-full font-bold text-lg text-center transition-all duration-300 hover:scale-105 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-brandBlue/30">
+                                    <div class="flex items-center justify-center">
+                                        <svg class="w-6 h-6 mr-3 group-hover:rotate-12 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                                        </svg>
+                                        Send a Text Message
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <p class="text-center text-brandBlue/70 text-sm">
+                                ⭐ Available 7 days a week • Book 3-5 days in advance for best availability
+                            </p>
                         </div>
                     </div>
                     
-                    <div class="mt-10 lg:mt-0 lg:col-span-6">
+                    <div class="mt-12 lg:mt-0 lg:col-span-5">
                         <div class="relative">
-                            <img src="attached_assets/Screenshot 2025-08-23 154642-Photoroom_1755989740498.png" 
-                                 alt="Ray's Beauty & Barber Logo" 
-                                 class="rounded-2xl ring-1 ring-brandBlue/10 shadow-2xl w-full h-96 object-contain">
+                            <!-- Decorative Elements -->
+                            <div class="absolute -top-8 -right-8 w-24 h-24 bg-brandPink/20 rounded-full blur-2xl animate-pulse"></div>
+                            <div class="absolute -bottom-8 -left-8 w-32 h-32 bg-brandBlue/10 rounded-full blur-2xl animate-pulse"></div>
+                            
+                            <!-- Main Image -->
+                            <div class="relative bg-white/80 backdrop-blur-sm p-8 rounded-3xl shadow-2xl border border-brandBlue/10 transform hover:scale-105 transition-all duration-500">
+                                <img src="attached_assets/Screenshot 2025-08-23 154642-Photoroom_1755989740498.png" 
+                                     alt="Ray's Beauty & Barber - Professional Mobile Salon Services" 
+                                     class="w-full h-80 object-contain filter drop-shadow-xl">
+                                
+                                <!-- Floating Elements -->
+                                <div class="absolute -top-4 left-6 bg-brandPink text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg animate-bounce-in">
+                                    Licensed Cosmetologist
+                                </div>
+                                
+                                <div class="absolute -bottom-4 right-6 bg-brandBlue text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg animate-bounce-in">
+                                    Certified Nurse Assistant
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
