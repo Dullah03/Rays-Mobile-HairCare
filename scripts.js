@@ -57,18 +57,33 @@ document.addEventListener('DOMContentLoaded', function() {
     const V = CONFIG.version;
     
     function bump(href) {
-        const url = new URL(href, location.origin);
-        if (url.origin !== location.origin) return href;
-        if (url.pathname === '/') url.pathname = '/index.html';
-        if (!url.pathname.endsWith('.html')) return href;
-        url.searchParams.set('v', V);
-        url.searchParams.set('t', Date.now());
-        return url.pathname + '?' + url.searchParams.toString();
+        try {
+            const url = new URL(href, location.origin);
+            if (url.origin !== location.origin) return href;
+            if (url.pathname === '/') url.pathname = '/index.html';
+            if (!url.pathname.endsWith('.html')) return href;
+            url.searchParams.set('v', V);
+            url.searchParams.set('t', Date.now());
+            return url.toString();
+        } catch (e) {
+            // If URL parsing fails, return original href
+            return href;
+        }
     }
     
     document.querySelectorAll('a[href]').forEach(a => {
-        a.addEventListener('click', () => {
-            a.href = bump(a.href);
+        a.addEventListener('click', (e) => {
+            // Only modify href for left clicks, not right clicks or middle clicks
+            if (e.button === 0 && !e.ctrlKey && !e.metaKey) {
+                a.href = bump(a.href);
+            }
+        });
+        
+        // Also handle mousedown for better compatibility
+        a.addEventListener('mousedown', (e) => {
+            if (e.button === 0 && !e.ctrlKey && !e.metaKey) {
+                a.href = bump(a.href);
+            }
         });
     });
 });
