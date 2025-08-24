@@ -1248,5 +1248,42 @@
     </footer>
 
     <script src="scripts.js"></script>
+    
+    <!-- FAQ Toggle Inline Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('DOM loaded, setting up FAQ toggles...');
+            
+            // Wait a bit for everything to be ready
+            setTimeout(() => {
+                const faqToggles = document.querySelectorAll('.faq-toggle');
+                console.log('Found FAQ toggles:', faqToggles.length);
+                
+                faqToggles.forEach((toggle, index) => {
+                    console.log(`Setting up FAQ toggle ${index + 1}`);
+                    
+                    toggle.addEventListener('click', function(e) {
+                        console.log('FAQ clicked!');
+                        e.preventDefault();
+                        
+                        const content = this.nextElementSibling;
+                        const icon = this.querySelector('.faq-icon');
+                        
+                        if (content && icon) {
+                            if (content.classList.contains('hidden')) {
+                                content.classList.remove('hidden');
+                                icon.textContent = '−';
+                                console.log('Expanded FAQ');
+                            } else {
+                                content.classList.add('hidden');
+                                icon.textContent = '+';
+                                console.log('Collapsed FAQ');
+                            }
+                        }
+                    });
+                });
+            }, 200);
+        });
+    </script>
 </body>
 </html>

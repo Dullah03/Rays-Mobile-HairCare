@@ -72,36 +72,39 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
-    // FAQ Toggle Functionality
-    console.log('Setting up FAQ toggles...');
-    const faqToggles = document.querySelectorAll('.faq-toggle');
-    console.log('Found FAQ toggles:', faqToggles.length);
-    
-    faqToggles.forEach((toggle, index) => {
-        console.log(`Adding listener to FAQ ${index + 1}`);
-        toggle.addEventListener('click', function(e) {
-            console.log('FAQ toggle clicked!');
-            e.preventDefault();
-            
-            const content = this.nextElementSibling;
-            const icon = this.querySelector('.faq-icon');
-            
-            console.log('Content element:', content);
-            console.log('Icon element:', icon);
-            
-            if (content && content.classList.contains('hidden')) {
-                // Expand
-                content.classList.remove('hidden');
-                if (icon) icon.textContent = '−';
-                console.log('Expanded FAQ');
-            } else if (content) {
-                // Collapse
-                content.classList.add('hidden');
-                if (icon) icon.textContent = '+';
-                console.log('Collapsed FAQ');
-            }
+    // FAQ Toggle Functionality - Set up after a small delay to ensure elements are ready
+    setTimeout(() => {
+        console.log('Setting up FAQ toggles...');
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        console.log('Found FAQ toggles:', faqToggles.length);
+        
+        faqToggles.forEach((toggle, index) => {
+            console.log(`Adding listener to FAQ ${index + 1}`);
+            toggle.addEventListener('click', function(e) {
+                console.log('FAQ toggle clicked!');
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('.faq-icon');
+                
+                console.log('Content element:', content);
+                console.log('Icon element:', icon);
+                
+                if (content && content.classList.contains('hidden')) {
+                    // Expand
+                    content.classList.remove('hidden');
+                    if (icon) icon.textContent = '−';
+                    console.log('Expanded FAQ');
+                } else if (content) {
+                    // Collapse
+                    content.classList.add('hidden');
+                    if (icon) icon.textContent = '+';
+                    console.log('Collapsed FAQ');
+                }
+            });
         });
-    });
+    }, 100);
 });
 
 // Mobile Menu Toggle
