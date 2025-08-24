@@ -383,6 +383,45 @@ if ('serviceWorker' in navigator) {
     });
 }
 
+// Contact Modal Functions
+function openContactModal() {
+    const modal = document.getElementById('contact-modal');
+    if (modal) {
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeContactModal() {
+    const modal = document.getElementById('contact-modal');
+    if (modal) {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+}
+
+// Schedule Appointment Button Handler
+document.addEventListener('DOMContentLoaded', function() {
+    const scheduleBtn = document.getElementById('availability-badge');
+    
+    if (scheduleBtn) {
+        scheduleBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            openContactModal();
+        });
+    }
+    
+    // Close modal on escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            const modal = document.getElementById('contact-modal');
+            if (modal && !modal.classList.contains('hidden')) {
+                closeContactModal();
+            }
+        }
+    });
+});
+
 // Export configuration for potential future use
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = CONFIG;
