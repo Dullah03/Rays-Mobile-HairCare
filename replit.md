@@ -13,7 +13,7 @@ Preferred communication style: Simple, everyday language.
 ### Frontend Architecture
 - **Static Site Structure**: Pure HTML/CSS/JavaScript multi-page application with no build process
 - **Styling Framework**: Tailwind CSS via CDN for rapid development and consistent design system
-- **Typography**: Google Fonts integration with Inter for body text and Plus Jakarta Sans for headings
+- **Typography**: Simplified two-font system using Alex Brush for logo personality and DM Sans for all other text (headings, body, navigation)
 - **Responsive Design**: Mobile-first approach with Tailwind's responsive utilities
 
 ### Design System
