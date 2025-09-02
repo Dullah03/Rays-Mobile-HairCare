@@ -1,6 +1,6 @@
 # Overview
 
-This is a multi-page static website for "Ray's Beauty & Barber", a mobile salon service specializing in in-home beauty care for seniors and homebound clients in the Seattle area. The business is owned by Ray Llarenas, a Certified Nurse Assistant and licensed cosmetologist who provides professional salon services directly to clients' homes.
+This is a multi-page static website for "Ray's Beauty & Barber", a mobile salon service specializing in in-home beauty care for seniors and homebound clients in the Seattle area. The business is owned by Ray Llarenas, a Certified Medical Assistant and licensed cosmetologist who provides professional salon services directly to clients' homes.
 
 The site serves as a digital presence to showcase services, build trust with potential clients, and facilitate appointment booking through phone and text communication. It emphasizes accessibility, warmth, and professionalism to appeal to the target demographic of seniors and their families.
 
